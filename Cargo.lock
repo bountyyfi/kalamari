@@ -1602,7 +1602,7 @@ version = "0.0.2"
 dependencies = [
  "anyhow",
  "async-trait",
- "base64 0.21.7",
+ "base64 0.22.1",
  "boa_engine",
  "bytes",
  "chrono",

@@ -70,7 +70,7 @@ futures = "0.3"
 async-trait = "0.1"
 
 # Base64 for data URLs
-base64 = "0.21"
+base64 = "0.22"
 
 # Time handling
 chrono = { version = "0.4", features = ["serde"] }
