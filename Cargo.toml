@@ -77,7 +77,7 @@ chrono = { version = "0.4", features = ["serde"] }
 
 [dev-dependencies]
 tokio-test = "0.4"
-wiremock = "0.5"
+wiremock = "0.6"
 criterion = "0.5"
 tempfile = "3.9"
 
